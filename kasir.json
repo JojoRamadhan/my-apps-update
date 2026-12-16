@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "",
-  "catatan": "Rilis awal aplikasi kasir."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/JojoRamadhan/my-apps-update/releases/download/kasir-v1.1/app-release.apk",
+  "catatan": "Tambah sistem deposit, konfirmasi hapus barang, dan hapus transaksi dengan PIN Pemilik."
 }
