@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkUrl": "https://github.com/JojoRamadhan/my-apps-update/releases/download/kasir-v1.2/Kasir-v1.2.apk",
   "catatan": "Tambah menu Pelanggan & Deposit, riwayat mutasi deposit, dan integrasi laporan kas."
 }
