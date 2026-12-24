@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/JojoRamadhan/my-apps-update/releases/download/kasir-v1.2/Kasir-v1.2.apk",
-  "catatan": "Tambah menu Pelanggan & Deposit, riwayat mutasi deposit, dan integrasi laporan kas."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/JojoRamadhan/my-apps-update/releases/download/kasir-v1.3/Kasir-v1.3.apk",
+  "catatan": "Tampilan katalog produk di halaman transaksi kini lebih lega dengan header pencarian ringkas dan identitas toko dipindah ke panel nota sebelah kanan."
 }
