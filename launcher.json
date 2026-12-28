@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.3/launcher-v1.3.apk",
-  "catatan": "Upgrade AI Agent Co-Pilot (Observe -> Think -> Act), cek kemacetan 2-3 km di depan via TomTom Traffic API + cache hemat kuota, Floating Card peringatan macet/padat, heading GPS, serta audit & optimasi stabilitas HU."
+    "versionCode":  5,
+    "versionName":  "1.4",
+    "apkUrl":  "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.4/launcher-v1.4.apk",
+    "releaseNotes":  "Upgrade AI Agent Co-Pilot penuh (Mode Malam/Tol/Parkir, cari SPBU/bengkel terdekat, kirim kabar Telegram via suara, catat servis/odometer via suara, kontrol kokpit majemuk), tombol Info Macet Otomatis di Control Center, deteksi Radio HU otomatis, status Bluetooth real-time, floating banner ShareLok, dan rotasi multi-key Gemini."
 }
