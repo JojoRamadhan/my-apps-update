@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/JojoRamadhan/my-apps-update/releases/download/kasir-v1.4/Kasir-v1.4.apk",
-  "catatan": "Aplikasi kini tampil benar-benar full screen tanpa celah putih di bagian atas (status bar dan navigation bar otomatis tersembunyi)."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/JojoRamadhan/my-apps-update/releases/download/kasir-v1.5/Kasir-v1.5.apk",
+  "catatan": "Tambah QRIS Dinamis DANA Bisnis auto-lunas lintas perangkat, sinkron real-time ke layar pelanggan STB HG680, serta kirim nota otomatis membuka WhatsApp Bisnis."
 }
