@@ -1,6 +1,6 @@
 {
-    "versionCode":  9,
-    "versionName":  "1.8",
-    "apkUrl":  "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.8/launcher-v1.8.apk",
-    "releaseNotes":  "Jadwal Shalat akurat berbasis GPS Kemenag RI (pengingat otomatis saat berkendara \u0026 tanya jawab AI Agent) + sapaan penumpang 100% otonom tanpa tombol manual (AI Agent memilih momen paling alami dan menyinkronkan kalimat dengan kondisi perjalanan)."
+    "versionCode":  10,
+    "versionName":  "1.9",
+    "apkUrl":  "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.9/launcher-v1.9.apk",
+    "releaseNotes":  "Kirim data penumpang sebelum naik mobil saat HU masih mati (antrean Telegram 24 jam + tarik instan begitu internet HU menyala), dukung format cepat \u0027penumpang: ...\u0027 atau \u0027/penumpang ...\u0027, bersih tanpa tombol inline, dan otomatis menyegarkan keyboard menu Telegram."
 }
