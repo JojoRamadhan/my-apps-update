@@ -1,6 +1,6 @@
 {
-    "versionCode":  11,
-    "versionName":  "1.10",
-    "apkUrl":  "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.10/launcher-v1.10.apk",
-    "releaseNotes":  "Tambahan template cepat 1-ketuk salin di menu Telegram (Penumpang \u0026 /menu) dengan daftar keluarga siap edit (Deby, Arsya, Keenan, Ibu, Bapak) supaya kirim data penumpang sebelum berangkat makin praktis."
+    "versionCode":  12,
+    "versionName":  "1.11",
+    "apkUrl":  "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.11/launcher-v1.11.apk",
+    "releaseNotes":  "Template cepat penumpang Telegram diperbarui menjadi format ringkas nama \u0026 umur: Papa (sopir), Mama Deby 30, Arsya 7, Keenan 2, Ibu 63, Bapak 72."
 }
