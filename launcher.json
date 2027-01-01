@@ -1,6 +1,6 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.11",
-    "apkUrl":  "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.11/launcher-v1.11.apk",
-    "releaseNotes":  "Template cepat penumpang Telegram diperbarui menjadi format ringkas nama \u0026 umur: Papa (sopir), Mama Deby 30, Arsya 7, Keenan 2, Ibu 63, Bapak 72."
+    "versionCode":  13,
+    "versionName":  "1.12",
+    "apkUrl":  "https://github.com/JojoRamadhan/my-apps-update/releases/download/launcher-v1.12/launcher-v1.12.apk",
+    "releaseNotes":  "Fix bug suara otonom terlewat saat idle (sapaan penumpang \u0026 shalat kini pasti berbunyi dalam 30 detik - 3,5 menit), umur penumpang dikonversi jadi kategori usia tanpa pernah disebut/salah baca \u0027kelas 7\u0027, serta gaya bicara Jazzy jauh lebih luwes, ceria \u0026 santai (tidak seperti pembawa berita)."
 }
